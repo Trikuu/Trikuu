@@ -214,7 +214,7 @@ Concepts:     Zero-Knowledge Proofs (learning), Side-channel Resistance, Key Der
 ---
 
 <!--
-  ╔══════════════════════════════════════════════════════════════════════════════╗
+  ╔═══════════════════════════════════════════════════════════════════════════════╗
   ║  FOOTER: This README lives in the special 'Trikuu' repository (same as       ║
   ║  username) which GitHub automatically displays on the profile page.          ║
   ║                                                                              ║
