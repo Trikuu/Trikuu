@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Rohan** — a developer from Vizianagaram, India who mainly works with **Python** and **Ruby** on the backend.
+Hi, I'm **Rohan** — a developer from  India who mainly works with **Python** and **Ruby** on the backend.
 
 I learn best by building complete projects end to end. My recent work includes a Flask + PostgreSQL task marketplace with Razorpay payments (**ZipTask**), a Ruby/Sinatra online examination system, and a small Flask + SQLite expense tracker with Chart.js visualizations. Alongside web development, I've been studying cryptography by implementing algorithms from scratch — from classical ciphers to RSA, AES, and Diffie–Hellman — in Python and C.
 
