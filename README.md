@@ -20,30 +20,16 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Trikuu"
-        self.role = "Full-Stack Developer"
-        self.location = "Vizianagaram, India"
-        self.focus = [
-            "Backend Architecture (Flask, Sinatra)",
-            "Cryptography & Security Engineering",
-            "Payment Systems & Wallet Integration",
-            "Real-time Applications",
-            "Database Design (PostgreSQL, SQLite)"
-        ]
-        self.currently_learning = ["Rust", "System Design", "Advanced Cryptography"]
-        self.open_to = "Backend Roles | Security Engineering | Open Source"
+Hi, I'm **Rohan** — a developer from Vizianagaram, India who mainly works with **Python** and **Ruby** on the backend.
 
-    def say_hi(self):
-        return "I build secure, scalable systems that solve real problems."
+I learn best by building complete projects end to end. My recent work includes a Flask + PostgreSQL task marketplace with Razorpay payments (**ZipTask**), a Ruby/Sinatra online examination system, and a small Flask + SQLite expense tracker with Chart.js visualizations. Alongside web development, I've been studying cryptography by implementing algorithms from scratch — from classical ciphers to RSA, AES, and Diffie–Hellman — in Python and C.
 
-dev = Developer()
-print(dev.say_hi())
-```
+I care about clean structure, secure defaults, and documentation that actually helps the next person (or future me) understand the code. This profile is a record of that learning process — mistakes, iterations, and all.
 
-**🎯 What drives me:** Clean architecture, security-first mindset, and turning complex requirements into maintainable code.
+- 🔨 **Currently building:** backend applications with Flask, PostgreSQL, and payment integrations
+- 🔐 **Exploring:** cryptography, authentication, and secure application design
+- 🌱 **Learning in public:** one repository, one README, one commit at a time
+- 📫 **Reach me:** LinkedIn or email below
 
 ---
 
@@ -182,10 +168,10 @@ Concepts:     Zero-Knowledge Proofs (learning), Side-channel Resistance, Key Der
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/" target="_blank">
+  <a href="https://www.linkedin.com/in/chaitanya-rohan/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:" target="_blank">
+  <a href="mailto: chaitanyarohan11@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Trikuu" target="_blank">
